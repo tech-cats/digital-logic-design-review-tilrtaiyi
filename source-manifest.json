@@ -1,0 +1,92 @@
+[
+  {
+    "name": "L1 -2 数制与编码.pdf",
+    "pages": 30,
+    "original": "assets/documents/source-01.pdf",
+    "sha256": "d9103b2b06f08841ac3c9c0e6cb5b843757680e42667bb95cbede60dee572bbf"
+  },
+  {
+    "name": "L2 -1 布尔代数1.pdf",
+    "pages": 62,
+    "original": "assets/documents/source-02.pdf",
+    "sha256": "8c5110a8417826d4a8d43495ef36e271d51f5ddd881d1712b58e76460d95b007"
+  },
+  {
+    "name": "L2-3-布尔逻辑.pdf",
+    "pages": 52,
+    "original": "assets/documents/source-03.pdf",
+    "sha256": "7c25d1ce1bf2b730a1d14e8ac0cdca0e5d0bfbf487cd0ef026cd091a554ef3e7"
+  },
+  {
+    "name": "L4-卡诺图.pdf",
+    "pages": 56,
+    "original": "assets/documents/source-04.pdf",
+    "sha256": "b6711246a2b925059dc67f1ee9521650bff859688c6511de059cac0962f97c7f"
+  },
+  {
+    "name": "05 组合电路的分析及设计方法.pdf",
+    "pages": 22,
+    "original": "assets/documents/source-05.pdf",
+    "sha256": "9e9d035d3ae6e1dc4f3648bb0454ceae1adbebaf063ca387999102090eace1bc"
+  },
+  {
+    "name": "L6- Verilog HDL.pdf",
+    "pages": 64,
+    "original": "assets/documents/source-06.pdf",
+    "sha256": "91e845e3c2d1b4401c2b207402f54e762dd32b16529f222a16e01a69e9ff90f4"
+  },
+  {
+    "name": "07 组合逻辑元件-verilog实现.pdf",
+    "pages": 46,
+    "original": "assets/documents/source-07.pdf",
+    "sha256": "5ae606b98c1f68709756c9d0086ff4f73ffef878d8091756b1278137432e3faf"
+  },
+  {
+    "name": "08 时序逻辑元件.pdf",
+    "pages": 53,
+    "original": "assets/documents/source-08.pdf",
+    "sha256": "39cf9e542cee5981c0bc85b81663f6567e84d644fbe09da00f44a67ac88172e9"
+  },
+  {
+    "name": "09 寄存器与计数器.pdf",
+    "pages": 49,
+    "original": "assets/documents/source-09.pdf",
+    "sha256": "05fce4e3d30da86e155cb2ce71c40a775cd1824390570bf7ad6e7eb16a783bc9"
+  },
+  {
+    "name": "10 时序逻辑电路分析_20251029151025.pdf",
+    "pages": 11,
+    "original": "assets/documents/source-10.pdf",
+    "sha256": "f1207d34ed408560c1b8323f9a02f5785703d7481ef5680c4936bc2f4ec21d95"
+  },
+  {
+    "name": "11 同步时序逻辑设计_20251029150725.pdf",
+    "pages": 47,
+    "original": "assets/documents/source-11.pdf",
+    "sha256": "630ca1e4c1e3d0227be2bd5b1198c052b337b9e8f1f1d0284429e5e97256c6bc"
+  },
+  {
+    "name": "12 利用中规模计数器芯片设计时序逻辑电路.pdf",
+    "pages": 41,
+    "original": "assets/documents/source-12.pdf",
+    "sha256": "9387968ebc5ee99e706ceb1bc318ae20fb1455dd67b0b879389e6f95e6f6cf66"
+  },
+  {
+    "name": "13-555定时器及其应用.pdf",
+    "pages": 39,
+    "original": "assets/documents/source-13.pdf",
+    "sha256": "d57d28e112f26328daf73a4034d7752cf86bed9463b3b889da3b3e2bce9f24e5"
+  },
+  {
+    "name": "14 同步时序逻辑设计实例——自动售卖机、BCD码检测器.pdf",
+    "pages": 18,
+    "original": "assets/documents/source-14.pdf",
+    "sha256": "a6045f1293532c99ab2e98d7dc876329280f910db7b828fff690de16ba0aa526"
+  },
+  {
+    "name": "数字逻辑设计练习题_带答案_2026.pptx",
+    "pages": 22,
+    "original": "assets/documents/source-15.pptx",
+    "sha256": "12e5db0526ebeccc6bca9559ea67c3ca17ca7717e0685e1cefc6252fd454ea60"
+  }
+]
